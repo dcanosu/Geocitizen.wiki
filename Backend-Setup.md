@@ -22,10 +22,10 @@ This script `backend.sh` automates the installation and deployment of the **Geoc
 
 ---
 
-## 🔧 Funcionalidades
+## 🔧 Features
 
-### 1. **Instalar Dependencias**
-Instala herramientas necesarias: Java, Maven, PostgreSQL, Git y Tomcat 10.
+### 1. **Install Dependencies**
+Installs required tools: Java, Maven, PostgreSQL, Git, and Tomcat 10.
 
 ```bash
 install_dependencies
@@ -33,30 +33,26 @@ install_dependencies
 
 ---
 
-### 2. **Configurar PostgreSQL**
-Crea una base de datos y un usuario con permisos adecuados.
+### 2. **Configure PostgreSQL**
+Creates a database and a user with proper permissions.
 
 ```bash
 configure_postgres
 ```
 
-Acciones:
-- Crea rol de PostgreSQL
-- Crea base de datos
-- Da permisos de creación de bases de datos
+Actions:
+- Creates PostgreSQL role
+- Creates database
+- Grants database creation permissions
 
 ---
 
-### 3. **Configurar Tomcat**
-Agrega usuario administrador al archivo `tomcat-users.xml` para habilitar el acceso a las interfaces administrativas.
+### 3. **Configure Tomcat**
+Adds an admin user to the `tomcat-users.xml` file to enable access to admin interfaces.
 
 ```bash
 configure_tomcat
 ```
-
-Roles configurados:
-- `manager-gui`
-- `manager-script`
 
 ---
 
