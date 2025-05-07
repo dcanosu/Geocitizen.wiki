@@ -51,6 +51,6 @@ By making these changes, we were able to resolve the issues and successfully bui
 
 ### 1. node-sass dependency. This dependency needs python 2.7 to be installed so we need to install it.
 
-### 2. vue-material: ^1.0.0-beta-7" dependency needs to be upgrade to ^1.0.0-beta-11 because the initial version does not work as expected
+### 2. vue-material: ^1.0.0-beta-7" dependency needs to be upgrade to ^1.0.0-beta-11 because the initial version does not work as expected.
 
 ### 3. Node 14 is required to do the build since it fails with newer versions.
