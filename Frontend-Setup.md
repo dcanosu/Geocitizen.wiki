@@ -51,7 +51,7 @@ This script performs the following steps:
 
 ---
 
-## 📌 Notas
+## 📌 Notes
 
 - This script is intended for development or staging environments
 
