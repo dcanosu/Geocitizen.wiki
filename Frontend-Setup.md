@@ -33,14 +33,14 @@ geocitizen/
 
 This script performs the following steps:
 
-1. **Updates the vue-material version in package.json (if needed)..
-2. **Modifies the backend URL in main.js.
-3. **Installs NVM and Node.js v14 if not present.
-4. **Installs Python 2.7 with pyenv
-5. **Installs npm dependencies.
-6. **Runs the production build with `npm run build`
-7. **Fixes relative paths in index.html to avoid production errors.
-8. **Moves the compiled content (dist/) to the backend directory (src/main/webapp).
+1. Updates the vue-material version in package.json (if needed)..
+2. Modifies the backend URL in main.js.
+3. Installs NVM and Node.js v14 if not present.
+4. Installs Python 2.7 with pyenv
+5. Installs npm dependencies.
+6. Runs the production build with `npm run build`
+7. Fixes relative paths in index.html to avoid production errors.
+8. Moves the compiled content (dist/) to the backend directory (src/main/webapp).
 
 ---
 
