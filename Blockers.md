@@ -49,4 +49,5 @@ By making these changes, we were able to resolve the issues and successfully bui
 
 # Blockers During the Frontend Process of the App
 
+The main blockers we encountered during the process of building this app were related to the dependencies already included in the `` file. Some of the dependencies were deprecated, which caused issues with the frontend build. To fix this, we had to update or change several dependencies in the `` file.
 
