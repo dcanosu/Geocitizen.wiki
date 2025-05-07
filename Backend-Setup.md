@@ -7,18 +7,18 @@ This script `backend.sh` automates the installation and deployment of the **Geoc
 
 ---
 
-## 📁 Contenido del Script
+## 📁 Script Content
 
-### 🎨 Variables de Configuración
+### 🎨 Configuration Variables
 
-| Variable        | Descripción                        |
-|----------------|------------------------------------|
-| `DB_NAME`       | Nombre de la base de datos a crear |
-| `DB_USER`       | Usuario de PostgreSQL              |
-| `DB_PASS`       | Contraseña del usuario PostgreSQL  |
-| `TOMCAT_USER`   | Usuario para acceder a Tomcat      |
-| `TOMCAT_PASS`   | Contraseña del usuario Tomcat      |
-| `APP_URL`       | URL del repositorio de la app      |
+| Variable        | Description                        |
+|-----------------|------------------------------------|
+| `DB_NAME`       | Database name                      |
+| `DB_USER`       | PostgreSQL User                    |
+| `DB_PASS`       | PostgreSQL User Password           |
+| `TOMCAT_USER`   | Tomcat User                        |
+| `TOMCAT_PASS`   | Tomcat User Password               |
+| `APP_URL`       | App Repository Url.                |
 
 ---
 
