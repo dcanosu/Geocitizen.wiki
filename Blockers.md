@@ -47,6 +47,6 @@ sed -i '584a\
 
 By making these changes, we were able to resolve the issues and successfully build the app.
 
-
+# Blockers During the Frontend Process of the App
 
 
