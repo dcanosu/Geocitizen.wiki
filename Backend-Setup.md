@@ -1,9 +1,9 @@
 
-# 🛠️ Wiki: Despliegue Backend Geocitizen
+# 🛠️ Wiki: Backend Deployment Geocitizen
 
-## 📄 Descripción General
+## 📄 General Description
 
-Este script `backend.sh` automatiza la instalación y despliegue del backend del proyecto **Geocitizen** en un entorno Ubuntu con PostgreSQL, Tomcat y Maven. Se encarga de instalar dependencias, clonar el proyecto, configurar la base de datos, ajustar archivos del proyecto y desplegar la aplicación en Tomcat.
+This script `backend.sh` automates the installation and deployment of the **Geocitizen** project backend in an Ubuntu environment with PostgreSQL, Tomcat, and Maven. It handles installing dependencies, cloning the project, configuring the database, adjusting project files, and deploying the application on Tomcat.
 
 ---
 
