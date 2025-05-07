@@ -56,8 +56,8 @@ configure_tomcat
 
 ---
 
-### 4. **Clonar la Aplicación**
-Clona el repositorio de Geocitizen y accede al directorio clonado.
+### 4. **Clone the Application**
+Clones the Geocitizen repository and enters the cloned directory.
 
 ```bash
 clone_app
