@@ -1,4 +1,4 @@
-# Blockers During the Building Process of the App
+# Blockers During the Backend Building Process of the App:
 
 The main blockers we encountered during the process of building this app were related to the dependencies already included in the `pom.xml` file. Some of the dependencies were deprecated, which caused issues with the backend build. To fix this, we had to update or change several dependencies in the `pom.xml` file.
 
