@@ -65,81 +65,81 @@ clone_app
 
 ---
 
-### 5. **Configurar Propiedades de la Aplicación**
-Sección placeholder para editar archivos de configuración como `application.properties` o `persistence.xml`.
+### 5. **Configure Application Properties**
+Placeholder section to edit configuration files like application.properties or persistence.xml.
 
 ```bash
 configure_application_properties
 ```
 
-> 📌 *Nota: Esta función aún no está implementada.*
+> 📌 *Note: This function is not yet implemented.*
 
 ---
 
-### 6. **Modificar `pom.xml`**
-Corrige dependencias faltantes o con errores de versión en el archivo Maven (`pom.xml`).
+### 6. **Modify `pom.xml`**
+Fixes missing or version-error dependencies in the Maven `pom.xml` file.
 
 ```bash
 modify_pom
 ```
 
-Cambios:
-- Añade repositorio Maven Central (HTTPS)
-- Corrige `servlet-api` → `javax.servlet-api`
-- Fija versión de dependencia de Facebook a `2.0.3.RELEASE`
-- Corrige error de tipografía en `security.gauth2` → `security.oauth2`
+Changes:
+- Adds Maven Central repository (HTTPS)
+- Fixes `servlet-api` → `javax.servlet-api`
+- Sets Facebook dependency version to `2.0.3.RELEASE`
+- Fixes typo `security.gauth2` → `security.oauth2`
 
 ---
 
-### 7. **Compilar el Proyecto**
-Construye el proyecto usando Maven.
+### 7. **Build the Project**
+Builds the project using Maven.
 
 ```bash
 build_app
 ```
 
-Resultado: genera el archivo `citizen.war` en el directorio `target`.
+Result: generates the `citizen.war` file in the `target` directory.
 
 ---
 
-### 8. **Desplegar la Aplicación**
-Copia el archivo `citizen.war` al directorio de despliegue de Tomcat y reinicia los servicios.
+### 8. **Deploy the Application**
+Copies the `citizen.war` file to Tomcat’s deployment directory and restarts services.
 
 ```bash
 deploy_app
 ```
 
-Pasos:
-- Detiene Tomcat
-- Elimina versión anterior del `war`
-- Copia nuevo `.war`
-- Cambia permisos
-- Reinicia Tomcat y PostgreSQL
+Steps:
+- Stops Tomcat
+- Deletes old `.war` version
+- Copies new `.war`
+- Changes permissions
+- Restarts Tomcat and PostgreSQL
 
 ---
 
-## 📝 Requisitos Previos
+## 📝 Prerequisites
 
-- Ubuntu 22.04 o superior (idealmente 24.04)
-- Acceso sudo
-- Conexión a internet (para clonar repositorio e instalar paquetes)
+- Ubuntu 22.04 or higher (ideally 24.04)
+- Sudo access
+- Internet connection (to clone the repository and install packages)
 
 ---
 
-## 🚀 Ejecución del Script
+## 🚀 Running the Script
 
 ```bash
 chmod +x backend.sh
 ./backend.sh
 ```
 
-> 🔐 Asegúrate de correrlo como usuario con privilegios sudo o superusuario.
+> 🔐 Make sure to run it as a user with sudo privileges or as superuser.
 
 ---
 
-## 🧩 Pendientes o Mejoras
+## 🧩 Pending Tasks or Improvements
 
-- Implementar `configure_application_properties` para definir configuración del entorno.
-- Validar si el puerto de Tomcat está disponible.
-- Manejar errores si el proyecto ya está clonado.
-- Añadir `check` para servicios ya instalados.
+- Implement `configure_application_properties` to define environment configuration.
+- Validate if the Tomcat port is available.
+- Handle errors if the project is already cloned.
+- Add check for already installed services.
